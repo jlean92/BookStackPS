@@ -18,3 +18,11 @@
 - HTTPS enforcement.
 - HTTP redirect protection.
 - In-memory connection management.
+- Reusable automatic API pagination.
+- Get-BookStackShelf command.
+- New-BookStackShelf command.
+- Set-BookStackShelf command.
+- Remove-BookStackShelf command.
+- Shelf filtering by ID and name.
+- Shelf book association management.
+- WhatIf and Confirm support for shelf operations.
