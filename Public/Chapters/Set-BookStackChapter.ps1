@@ -1,3 +1,37 @@
+﻿<#
+.SYNOPSIS
+    Modifica o traslada un capitulo.
+
+.DESCRIPTION
+    Modifica o traslada un capitulo.
+    Utiliza la API REST de BookStack.
+
+.PARAMETER Id
+    Identificador numerico del recurso.
+
+.PARAMETER Name
+    Nombre del recurso.
+
+.PARAMETER Description
+    Descripcion del recurso.
+
+.PARAMETER BookId
+    Identificador del libro.
+
+.PARAMETER Priority
+    Prioridad de ordenacion del recurso.
+
+.EXAMPLE
+    Set-BookStackChapter -Id 1 -Priority 2
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Set-BookStackChapter {
 
     [CmdletBinding(SupportsShouldProcess)]

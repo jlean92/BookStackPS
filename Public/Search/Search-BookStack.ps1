@@ -1,3 +1,36 @@
+﻿<#
+.SYNOPSIS
+    Busca contenido en la documentacion.
+
+.DESCRIPTION
+    Realiza busquedas globales o limitadas a un libro o capitulo. Devuelve los resultados y metadatos de paginacion.
+
+.PARAMETER Query
+    Expresion de busqueda.
+
+.PARAMETER BookId
+    Identificador del libro.
+
+.PARAMETER ChapterId
+    Identificador del capitulo.
+
+.PARAMETER Count
+    Numero de resultados por pagina.
+
+.PARAMETER Page
+    Numero de pagina de resultados.
+
+.EXAMPLE
+    Search-BookStack -Query "Linux"
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Search-BookStack {
 
     [CmdletBinding(DefaultParameterSetName = "Global")]

@@ -1,3 +1,24 @@
+﻿<#
+.SYNOPSIS
+    Elimina un libro.
+
+.DESCRIPTION
+    Elimina el libro y puede afectar a los capitulos y paginas contenidos.
+
+.PARAMETER Id
+    Identificador numerico del recurso.
+
+.EXAMPLE
+    Remove-BookStackBook -Id 1 -WhatIf
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Remove-BookStackBook {
 
     [CmdletBinding(

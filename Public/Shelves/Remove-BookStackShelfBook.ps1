@@ -1,3 +1,27 @@
+﻿<#
+.SYNOPSIS
+    Desasocia libros de una estanteria.
+
+.DESCRIPTION
+    Elimina asociaciones sin eliminar los libros de BookStack.
+
+.PARAMETER ShelfId
+    Identificador de la estanteria.
+
+.PARAMETER BookIds
+    Identificadores de los libros.
+
+.EXAMPLE
+    Remove-BookStackShelfBook -ShelfId 1 -BookIds 2
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Remove-BookStackShelfBook {
 
     [CmdletBinding(SupportsShouldProcess)]

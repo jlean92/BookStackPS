@@ -1,3 +1,31 @@
+﻿<#
+.SYNOPSIS
+    Consulta los libros disponibles.
+
+.DESCRIPTION
+    Consulta los libros disponibles.
+    Utiliza la API REST de BookStack.
+
+.PARAMETER Id
+    Identificador numerico del recurso.
+
+.PARAMETER Name
+    Nombre del recurso.
+
+.PARAMETER ShelfId
+    Identificador de la estanteria.
+
+.EXAMPLE
+    Get-BookStackBook -Name "Servidores"
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Get-BookStackBook {
 
     [CmdletBinding(DefaultParameterSetName = "All")]

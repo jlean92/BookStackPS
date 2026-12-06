@@ -1,3 +1,27 @@
+﻿<#
+.SYNOPSIS
+    Asocia libros a una estanteria.
+
+.DESCRIPTION
+    Agrega libros conservando las asociaciones existentes y evitando duplicados.
+
+.PARAMETER ShelfId
+    Identificador de la estanteria.
+
+.PARAMETER BookIds
+    Identificadores de los libros.
+
+.EXAMPLE
+    Add-BookStackShelfBook -ShelfId 1 -BookIds 2,3
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Add-BookStackShelfBook {
 
     [CmdletBinding(SupportsShouldProcess)]

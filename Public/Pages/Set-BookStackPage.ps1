@@ -1,3 +1,42 @@
+﻿<#
+.SYNOPSIS
+    Modifica o traslada una pagina.
+
+.DESCRIPTION
+    Modifica el contenido, nombre, prioridad o ubicacion de una pagina.
+
+.PARAMETER Id
+    Identificador numerico del recurso.
+
+.PARAMETER Name
+    Nombre del recurso.
+
+.PARAMETER BookId
+    Identificador del libro.
+
+.PARAMETER ChapterId
+    Identificador del capitulo.
+
+.PARAMETER Markdown
+    Contenido en formato Markdown.
+
+.PARAMETER Html
+    Contenido en formato HTML.
+
+.PARAMETER Priority
+    Prioridad de ordenacion del recurso.
+
+.EXAMPLE
+    Set-BookStackPage -Id 1 -Markdown "# Contenido actualizado"
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Set-BookStackPage {
 
     [CmdletBinding(SupportsShouldProcess)]

@@ -1,3 +1,21 @@
+﻿<#
+.SYNOPSIS
+    Consulta el estado de la conexion activa.
+
+.DESCRIPTION
+    Devuelve el estado, URL y fecha de conexion sin exponer las credenciales.
+
+.EXAMPLE
+    Get-BookStackConnection
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Get-BookStackConnection {
 
     [CmdletBinding()]

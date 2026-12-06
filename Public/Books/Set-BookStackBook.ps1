@@ -1,3 +1,31 @@
+﻿<#
+.SYNOPSIS
+    Modifica un libro existente.
+
+.DESCRIPTION
+    Modifica un libro existente.
+    Utiliza la API REST de BookStack.
+
+.PARAMETER Id
+    Identificador numerico del recurso.
+
+.PARAMETER Name
+    Nombre del recurso.
+
+.PARAMETER Description
+    Descripcion del recurso.
+
+.EXAMPLE
+    Set-BookStackBook -Id 1 -Description "Documentacion tecnica"
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Set-BookStackBook {
 
     [CmdletBinding(SupportsShouldProcess)]

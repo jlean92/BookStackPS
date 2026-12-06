@@ -1,3 +1,36 @@
+﻿<#
+.SYNOPSIS
+    Sincroniza un archivo Markdown local con BookStack.
+
+.DESCRIPTION
+    Crea o actualiza una pagina desde un archivo Markdown. Identifica la pagina por nombre y ubicacion. El archivo local es la fuente de verdad.
+
+.PARAMETER Path
+    Ruta del archivo o directorio local.
+
+.PARAMETER Name
+    Nombre del recurso.
+
+.PARAMETER BookId
+    Identificador del libro.
+
+.PARAMETER ChapterId
+    Identificador del capitulo.
+
+.PARAMETER Force
+    Fuerza la actualizacion aunque no existan cambios.
+
+.EXAMPLE
+    Sync-BookStackPage -Path ".\Documento.md" -BookId 1
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Sync-BookStackPage {
 
     [CmdletBinding(SupportsShouldProcess)]

@@ -1,3 +1,24 @@
+﻿<#
+.SYNOPSIS
+    Elimina un capitulo.
+
+.DESCRIPTION
+    Elimina el capitulo y puede afectar a sus paginas.
+
+.PARAMETER Id
+    Identificador numerico del recurso.
+
+.EXAMPLE
+    Remove-BookStackChapter -Id 1 -WhatIf
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Remove-BookStackChapter {
 
     [CmdletBinding(

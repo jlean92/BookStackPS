@@ -1,3 +1,39 @@
+﻿<#
+.SYNOPSIS
+    Crea una pagina Markdown o HTML.
+
+.DESCRIPTION
+    Crea una pagina en un libro o capitulo. Markdown y Html son mutuamente excluyentes.
+
+.PARAMETER Name
+    Nombre del recurso.
+
+.PARAMETER BookId
+    Identificador del libro.
+
+.PARAMETER ChapterId
+    Identificador del capitulo.
+
+.PARAMETER Markdown
+    Contenido en formato Markdown.
+
+.PARAMETER Html
+    Contenido en formato HTML.
+
+.PARAMETER Priority
+    Prioridad de ordenacion del recurso.
+
+.EXAMPLE
+    New-BookStackPage -BookId 1 -Name "Servidor" -Markdown "# Servidor"
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function New-BookStackPage {
 
     [CmdletBinding(SupportsShouldProcess)]

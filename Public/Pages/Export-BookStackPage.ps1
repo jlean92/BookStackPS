@@ -1,3 +1,33 @@
+﻿<#
+.SYNOPSIS
+    Exporta una pagina a un archivo local.
+
+.DESCRIPTION
+    Descarga una pagina mediante un archivo temporal. Protege los archivos existentes salvo que se utilice Force.
+
+.PARAMETER Id
+    Identificador numerico del recurso.
+
+.PARAMETER Format
+    Formato de exportacion: Markdown, Html, Pdf o PlainText.
+
+.PARAMETER Path
+    Ruta del archivo o directorio local.
+
+.PARAMETER Force
+    Permite sobrescribir archivos existentes.
+
+.EXAMPLE
+    Export-BookStackPage -Id 1 -Format Pdf -Path ".\Documento.pdf"
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function Export-BookStackPage {
 
     [CmdletBinding(SupportsShouldProcess)]

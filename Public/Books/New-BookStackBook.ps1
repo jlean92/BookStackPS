@@ -1,3 +1,28 @@
+﻿<#
+.SYNOPSIS
+    Crea un nuevo libro.
+
+.DESCRIPTION
+    Crea un nuevo libro.
+    Utiliza la API REST de BookStack.
+
+.PARAMETER Name
+    Nombre del recurso.
+
+.PARAMETER Description
+    Descripcion del recurso.
+
+.EXAMPLE
+    New-BookStackBook -Name "Servidores"
+
+.NOTES
+    Modulo: BookStackPS
+    Version: 1.0.0
+    Autor: Jorge Leon
+
+.LINK
+    https://github.com/jlean92/BookStackPS
+#>
 function New-BookStackBook {
 
     [CmdletBinding(SupportsShouldProcess)]
