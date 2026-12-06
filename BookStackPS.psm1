@@ -1,3 +1,4 @@
+$script:BookStackConnection = $null
 # Load private functions
 $PrivateFunctions = Get-ChildItem `
     -Path "$PSScriptRoot\Private" `
