@@ -10,7 +10,8 @@ function Invoke-BookStackApi {
 
         [hashtable]$Body,
 
-        [hashtable]$Query
+        [hashtable]$Query,
+        [string]$OutFile
     )
 
     if ($null -eq $script:BookStackConnection) {
@@ -62,6 +63,10 @@ function Invoke-BookStackApi {
         $Parameters.Body = [System.Text.Encoding]::UTF8.GetBytes(
             ($Body | ConvertTo-Json -Depth 20 -Compress)
         )
+    }
+    if ($PSBoundParameters.ContainsKey("OutFile")) {
+        $Parameters["OutFile"] = $OutFile
+        $Headers["Accept"] = "*/*"
     }
 
     try {

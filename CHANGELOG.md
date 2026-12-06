@@ -55,3 +55,12 @@
 - Page priority management.
 - Page relocation between books and chapters.
 - WhatIf and Confirm support for page operations.
+- Search-BookStack command.
+- Global, book and chapter scoped searches.
+- Search pagination support.
+- Export-BookStackPage command.
+- Markdown, HTML, PDF and plain text export.
+- Binary file download support in the REST API handler.
+- Temporary file handling for safe exports.
+- File overwrite protection and Force support.
+- WhatIf support for document exports.
