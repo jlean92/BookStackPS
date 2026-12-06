@@ -64,3 +64,12 @@
 - Temporary file handling for safe exports.
 - File overwrite protection and Force support.
 - WhatIf support for document exports.
+- Sync-BookStackPage command.
+- Markdown file synchronization.
+- Automatic page creation and updating.
+- Duplicate page prevention.
+- Content change detection.
+- Line ending normalization.
+- UTF-8 file support.
+- Forced synchronization support.
+- WhatIf and Confirm support.
