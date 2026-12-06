@@ -36,3 +36,12 @@
 - Duplicate prevention in shelf book associations.
 - Preservation of existing shelf book associations.
 - WhatIf and Confirm support for book operations.
+- Get-BookStackChapter command.
+- New-BookStackChapter command.
+- Set-BookStackChapter command.
+- Remove-BookStackChapter command.
+- Chapter filtering by ID, name and book.
+- Combined chapter filtering.
+- Chapter priority management.
+- Chapter relocation between books.
+- WhatIf and Confirm support for chapter operations.
