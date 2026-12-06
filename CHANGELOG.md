@@ -26,3 +26,13 @@
 - Shelf filtering by ID and name.
 - Shelf book association management.
 - WhatIf and Confirm support for shelf operations.
+- Get-BookStackBook command.
+- New-BookStackBook command.
+- Set-BookStackBook command.
+- Remove-BookStackBook command.
+- Book filtering by ID, name and shelf.
+- Add-BookStackShelfBook command.
+- Remove-BookStackShelfBook command.
+- Duplicate prevention in shelf book associations.
+- Preservation of existing shelf book associations.
+- WhatIf and Confirm support for book operations.
