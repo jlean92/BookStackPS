@@ -45,3 +45,13 @@
 - Chapter priority management.
 - Chapter relocation between books.
 - WhatIf and Confirm support for chapter operations.
+- Get-BookStackPage command.
+- New-BookStackPage command.
+- Set-BookStackPage command.
+- Remove-BookStackPage command.
+- Markdown and HTML content support.
+- Page filtering by ID, name, book and chapter.
+- Combined page filtering.
+- Page priority management.
+- Page relocation between books and chapters.
+- WhatIf and Confirm support for page operations.
