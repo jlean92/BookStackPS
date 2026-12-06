@@ -1,0 +1,27 @@
+# Credentials and secrets
+.env
+.env.*
+secrets/
+credentials/
+*.credential
+*.pfx
+*.key
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Test results
+TestResults/
+coverage/
+
+# Distribution
+dist/
+build/
+*.zip
+*.nupkg
