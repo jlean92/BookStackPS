@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.0.1] - 2026-12-07
+
+### Fixed
+
+- Added missing installation and configuration guide.
+- Included the installation guide in the distribution package.
+
+### Documentation
+
+- Published BookStackPS documentation in BookStack.
+
+No functional changes.
+
 ## [1.0.0] - 2026-12-07
 
 ### Added

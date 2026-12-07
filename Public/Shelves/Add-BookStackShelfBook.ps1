@@ -16,7 +16,7 @@
 
 .NOTES
     Modulo: BookStackPS
-    Version: 1.0.0
+    Version: 1.0.1
     Autor: Jorge Leon
 
 .LINK
