@@ -1,4 +1,6 @@
 # BookStackPS
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207-blue)](https://github.com/PowerShell/PowerShell)
 
 Módulo de PowerShell para administrar y automatizar
 la documentación de BookStack mediante su API REST.
@@ -131,3 +133,14 @@ Jorge Leon
 ## Repositorio
 
 https://github.com/jlean92/BookStackPS
+
+## Licencia
+
+BookStackPS se distribuye bajo la licencia MIT.
+
+Consulta el archivo [LICENSE](LICENSE) para más información.
+
+## Disclaimer
+
+BookStackPS is an independent community project and is not officially
+affiliated with or endorsed by BookStack.
